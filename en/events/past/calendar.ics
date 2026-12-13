@@ -6,6 +6,18 @@ METHOD:PUBLISH
 X-WR-CALNAME:Past Events
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
+UID:event-perarignar-award-ceremony-2026@tamilisaisangam.in
+DTSTAMP:20260831T183000Z
+DTSTART:20261212T123000Z
+DTEND:20261212T150000Z
+SUMMARY:Tamil Isai Perarignar Award Ceremony 2026
+LOCATION:Raja Annamalai Mandram\, No. 5\, Esplanade Road\, Chennai 600 108
+DESCRIPTION:The Isai Perarignar award is presented on the opening day of th
+ e Isai Vizha.\nFees: Free entry. All are welcome.
+URL:https://tamilisaisangam.in/en/events/perarignar-award-ceremony-2026/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:event-thevaram-workshop-2026-11@tamilisaisangam.in
 DTSTAMP:20261007T183000Z
 DTSTART:20261128T043000Z
