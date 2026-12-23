@@ -6,18 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Upcoming Events
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:event-isai-vizha-2026@tamilisaisangam.in
-DTSTAMP:20260831T183000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261224
-SUMMARY:Tamil Isai Vizha 2026
-LOCATION:Raja Annamalai Mandram\, No. 5\, Esplanade Road\, Chennai 600 108
-DESCRIPTION:The Sangam's 12-day music festival\, held every December since 
- 1943.\nFees: Free entry. All are welcome.
-URL:https://tamilisaisangam.in/en/events/isai-vizha-2026/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:event-pann-research-conference-2026@tamilisaisangam.in
 DTSTAMP:20260831T183000Z
 DTSTART;VALUE=DATE:20261222
